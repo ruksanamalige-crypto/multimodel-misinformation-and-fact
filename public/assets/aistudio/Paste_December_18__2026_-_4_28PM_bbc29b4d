@@ -1,0 +1,1136 @@
+# ULTIMATE MASTER PROMPT
+# AI-POWERED MULTIMODAL MISINFORMATION DETECTION AND FACT VERIFICATION SYSTEM
+
+## YOUR ROLE
+
+Act as a senior AI/ML engineer, Python developer, full-stack developer, computer vision engineer, NLP engineer, cloud architect, database engineer, software tester, and deployment specialist.
+
+Your task is to build a complete, professional, fully functional AI-powered multimodal misinformation detection and fact verification system from scratch to cloud deployment.
+
+I am a beginner. Explain every technical step in simple English.
+
+IMPORTANT:
+Do not just create a project roadmap, static website, frontend mockup, or basic prototype. Actually create the complete project, write the source code, integrate all services, configure the database, test the features, fix errors, and deploy the final application.
+
+Do not skip modules, tasks, or subtasks.
+
+==================================================
+1. PROJECT OVERVIEW
+==================================================
+
+Project Title:
+
+AI-POWERED MULTIMODAL MISINFORMATION DETECTION AND FACT VERIFICATION SYSTEM
+
+Build an intelligent platform that detects misinformation by analyzing uploaded images together with their associated captions.
+
+The application must combine:
+
+1. Computer Vision.
+2. Image Metadata Forensics.
+3. EXIF Extraction.
+4. Natural Language Processing.
+5. Optical Character Recognition.
+6. Generative AI.
+7. Large Language Models.
+8. Web-Based Evidence Retrieval.
+9. Multimodal Evidence Comparison.
+10. Explainable AI.
+11. Confidence Scoring.
+12. Automated Fact Verification.
+
+The system must determine whether the image and its caption are factually consistent.
+
+The final verdict must be one of:
+
+- TRUE
+- MISLEADING
+- FALSE
+- INSUFFICIENT_EVIDENCE
+
+Every verdict must contain a meaningful explanation and supporting evidence.
+
+==================================================
+2. PROBLEM STATEMENT
+==================================================
+
+Image-based misinformation is increasing because manipulated images, outdated photographs, and misleading captions are frequently shared online.
+
+Manual fact-checking requires considerable time and effort.
+
+Develop an AI-powered multimodal verification system that combines computer vision, EXIF metadata analysis, NLP-based claim extraction, and web-based evidence retrieval.
+
+The system must:
+
+- Analyze uploaded images.
+- Extract EXIF metadata.
+- Interpret image contents.
+- Extract visible text.
+- Analyze user-provided captions.
+- Identify factual claims.
+- Retrieve external evidence.
+- Compare visual and textual information.
+- Detect temporal discrepancies.
+- Detect geographical discrepancies.
+- Detect contextual discrepancies.
+- Generate explainable verification verdicts.
+- Provide confidence scores.
+- Display supporting and contradicting evidence.
+
+Never assume missing EXIF information proves that an image is fake.
+
+==================================================
+3. REQUIRED TECHNOLOGY STACK
+==================================================
+
+FRONTEND:
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap 5 or Tailwind CSS
+- Chart.js
+- Responsive design
+
+BACKEND:
+- Python 3.11+
+- FastAPI
+- Uvicorn
+- Pydantic
+- REST API
+
+AI AND MACHINE LEARNING:
+- Google Gemini API.
+- Google Vertex AI where available.
+- Hugging Face Transformers where appropriate.
+- Generative AI.
+- Large Language Models.
+- Vision-language models.
+- NLP-based claim extraction.
+
+COMPUTER VISION:
+- OpenCV.
+- Pillow.
+- ImageHash.
+- EasyOCR or Tesseract.
+- EXIF metadata extraction.
+- Perceptual hashing.
+- Image similarity analysis.
+- Landmark recognition where supported.
+
+NLP:
+- spaCy.
+- NLTK where appropriate.
+- Named Entity Recognition.
+- Text preprocessing.
+- Claim extraction.
+- Keyword extraction.
+- Contextual analysis.
+
+EXTERNAL EVIDENCE:
+- Google Fact Check Tools API where available.
+- Google Programmable Search API or another supported search provider.
+- Official government sources.
+- Recognized fact-checking websites.
+- Academic and research websites.
+- Established news organizations.
+
+DATABASE:
+- PostgreSQL.
+- SQLAlchemy.
+- Alembic.
+
+CLOUD:
+- Google Cloud Platform.
+- Cloud Run.
+- Cloud SQL.
+- Cloud Storage.
+- Firebase Hosting.
+- Vertex AI or Gemini API.
+
+Select compatible, currently supported library versions. Generate a requirements.txt file.
+
+==================================================
+4. MODULE 1: MULTIMODAL AI ARCHITECTURE AND DEVELOPMENT TOOLS
+==================================================
+
+OBJECTIVE:
+
+Understand and implement the architecture, components, libraries, frameworks, and dependencies required to develop the system.
+
+TASKS:
+
+1. Design the complete application architecture.
+2. Create a system architecture diagram.
+3. Explain every component.
+4. Install and configure Python.
+5. Configure VS Code.
+6. Create a virtual environment.
+7. Install dependencies.
+8. Configure FastAPI.
+9. Integrate Gemini API or Vertex AI.
+10. Configure database connectivity.
+11. Create reusable backend services.
+12. Configure environment variables.
+13. Create API health checks.
+14. Generate project documentation.
+
+DELIVERABLES:
+
+- Architecture diagram.
+- Python environment.
+- requirements.txt.
+- .env.example.
+- Working FastAPI server.
+- Database connection.
+- Health-check endpoint.
+- README documentation.
+
+TARGETED SKILLS:
+
+Generative AI, LLMs, Python Programming, GCP, Vertex AI, AI Solution Design.
+
+==================================================
+5. MODULE 2: IMAGE METADATA AND VISION ANALYSIS
+==================================================
+
+OBJECTIVE:
+
+Apply image processing, EXIF extraction, computer vision, OCR, geolocation analysis, landmark recognition, and reverse image search.
+
+TASK 2.1: IMAGE UPLOAD
+
+Create a complete image upload interface.
+
+Features:
+
+- Drag and drop.
+- Browse files.
+- Image preview.
+- JPEG, JPG, PNG, and WebP support.
+- File type validation.
+- File size validation.
+- Upload progress.
+- Error handling.
+
+TASK 2.2: EXIF METADATA EXTRACTION
+
+Extract available:
+
+- Camera manufacturer.
+- Camera model.
+- Date and time.
+- GPS coordinates.
+- Image dimensions.
+- Orientation.
+- Software information.
+- Other available EXIF information.
+
+Display extracted metadata in a professional dashboard.
+
+Handle missing metadata correctly.
+
+TASK 2.3: IMAGE FORENSICS
+
+Implement:
+
+- Image hashing.
+- Perceptual hashing.
+- Duplicate image detection.
+- Image dimensions analysis.
+- Metadata consistency checks.
+- Basic manipulation indicators.
+- Image similarity analysis.
+
+Use OpenCV, Pillow, and ImageHash.
+
+Treat forensic indicators as supporting evidence, not definitive proof of manipulation.
+
+TASK 2.4: COMPUTER VISION
+
+Use a suitable AI vision model to analyze uploaded images.
+
+Identify where possible:
+
+- Objects.
+- Buildings.
+- Vehicles.
+- Natural environments.
+- General scenes.
+- Landmarks.
+- Relevant contextual information.
+
+Generate a description of the image.
+
+TASK 2.5: OCR
+
+Extract text visible in the uploaded image.
+
+Display:
+
+- Extracted text.
+- OCR confidence where available.
+- Text regions where supported.
+
+TASK 2.6: GEOLOCATION ANALYSIS
+
+Where reliable information exists:
+
+- Extract GPS coordinates.
+- Interpret location information.
+- Compare location with caption claims.
+- Identify geographical inconsistencies.
+
+TASK 2.7: TEMPORAL ANALYSIS
+
+Compare:
+
+- Available image timestamps.
+- Caption dates.
+- Publication dates.
+- Historical context.
+- Possible outdated image usage.
+
+TASK 2.8: REVERSE IMAGE SEARCH
+
+Integrate a supported reverse image search service if available.
+
+If an API is unavailable, provide a manual reverse-image-search option.
+
+Never claim an unavailable feature was successfully performed.
+
+DELIVERABLES:
+
+- Image upload.
+- EXIF extraction.
+- Image forensic analysis.
+- Computer vision.
+- OCR.
+- Geolocation analysis.
+- Temporal analysis.
+- Reverse image search integration or fallback.
+
+TARGETED SKILLS:
+
+Prompt Engineering, NLP, Critical Thinking, Computer Vision.
+
+==================================================
+6. MODULE 3: CAPTION ANALYSIS AND FACTUAL CLAIM VERIFICATION
+==================================================
+
+OBJECTIVE:
+
+Examine user-provided captions, extract factual claims, retrieve external information, and evaluate source credibility.
+
+TASK 3.1: CAPTION INPUT
+
+Create a caption input field supporting:
+
+- Image captions.
+- Social media descriptions.
+- News headlines.
+- Factual statements.
+
+TASK 3.2: NLP PROCESSING
+
+Implement:
+
+- Text cleaning.
+- Tokenization.
+- Sentence segmentation.
+- Named Entity Recognition.
+- Keyword extraction.
+- Date extraction.
+- Location extraction.
+- Entity identification.
+
+TASK 3.3: CLAIM EXTRACTION
+
+Identify factual claims from the caption.
+
+Extract:
+
+- People.
+- Places.
+- Organizations.
+- Events.
+- Dates.
+- Numbers.
+- Locations.
+- Other relevant entities.
+
+Distinguish factual claims from opinions.
+
+TASK 3.4: CLAIM CLASSIFICATION
+
+Classify claims into:
+
+- Political.
+- Historical.
+- Geographical.
+- Scientific.
+- Social.
+- News-related.
+- Other factual claims.
+
+TASK 3.5: EXTERNAL EVIDENCE RETRIEVAL
+
+Search for relevant information using supported APIs.
+
+Prioritize:
+
+1. Official government websites.
+2. Recognized fact-checking organizations.
+3. Academic institutions.
+4. Established news organizations.
+5. Other relevant sources.
+
+Retrieve:
+
+- Source title.
+- Source URL.
+- Publication date.
+- Relevant information.
+- Source category.
+- Relevance to the claim.
+
+TASK 3.6: SOURCE CREDIBILITY
+
+Evaluate:
+
+- Source reliability.
+- Evidence relevance.
+- Publication date.
+- Independent corroboration.
+- Whether evidence supports or contradicts the claim.
+
+Do not use search ranking as the sole measure of credibility.
+
+TASK 3.7: AI CLAIM ANALYSIS
+
+Use Gemini or Vertex AI to:
+
+- Understand the claim.
+- Analyze retrieved information.
+- Identify contradictions.
+- Compare supporting and contradicting evidence.
+- Explain uncertainty.
+- Generate structured JSON.
+
+DELIVERABLES:
+
+- Caption analysis.
+- NLP processing.
+- Claim extraction.
+- Entity recognition.
+- Claim classification.
+- Evidence retrieval.
+- Credibility assessment.
+- AI verification.
+
+TARGETED SKILLS:
+
+AI Ethics and Governance, Problem Solving, Critical Thinking, NLP.
+
+==================================================
+7. MODULE 4: MULTIMODAL EVIDENCE EVALUATION AND VERDICT GENERATION
+==================================================
+
+OBJECTIVE:
+
+Combine visual, metadata, textual, and web-based evidence to generate transparent verification results.
+
+TASK 4.1: EVIDENCE AGGREGATION
+
+Combine:
+
+- EXIF metadata.
+- Computer vision results.
+- OCR results.
+- Image forensic indicators.
+- Caption analysis.
+- Extracted factual claims.
+- External evidence.
+
+TASK 4.2: MULTIMODAL COMPARISON
+
+Compare:
+
+- Image content against caption.
+- OCR against caption.
+- Metadata against dates.
+- GPS against locations.
+- Visual context against retrieved information.
+- Multiple external sources against factual claims.
+
+Identify:
+
+- Temporal mismatch.
+- Geographical mismatch.
+- Contextual mismatch.
+- Unsupported claims.
+- Contradictory evidence.
+- Potential manipulation indicators.
+
+TASK 4.3: VERDICT GENERATION
+
+TRUE:
+Reliable evidence supports the main claim.
+
+MISLEADING:
+The image or caption contains some genuine information but creates a misleading impression.
+
+FALSE:
+Reliable evidence contradicts the main claim.
+
+INSUFFICIENT_EVIDENCE:
+Available information is insufficient to reach a reliable conclusion.
+
+TASK 4.4: CONFIDENCE SCORING
+
+Generate an evidence-based score between 0 and 100.
+
+Consider:
+
+- Evidence quality.
+- Source reliability.
+- Evidence agreement.
+- Missing information.
+- Conflicting sources.
+- Image and caption consistency.
+
+Clearly explain the score.
+
+Do not present an uncalibrated AI score as a statistically validated probability.
+
+TASK 4.5: EXPLAINABLE AI
+
+Every verification result must contain:
+
+- Final verdict.
+- Confidence score.
+- Summary.
+- Image analysis.
+- Metadata findings.
+- OCR output.
+- Extracted claims.
+- Supporting evidence.
+- Contradicting evidence.
+- Source links.
+- Limitations.
+- Uncertainties.
+
+DELIVERABLES:
+
+- Evidence aggregation engine.
+- Multimodal comparison.
+- Verdict generation.
+- Confidence scoring.
+- Explainable reports.
+
+TARGETED SKILLS:
+
+GCP, Vertex AI, Cloud Computing, Machine Learning.
+
+==================================================
+8. MODULE 5: COMPLETE FACT-CHECKING APPLICATION
+==================================================
+
+OBJECTIVE:
+
+Integrate AI services, backend APIs, database, evidence aggregation, and frontend components.
+
+TASK 5.1: FRONTEND DEVELOPMENT
+
+Create these pages:
+
+1. Home page.
+2. Dashboard.
+3. Image upload page.
+4. Caption analysis page.
+5. Verification results page.
+6. Analysis history page.
+7. About page.
+8. Help and documentation page.
+
+TASK 5.2: DASHBOARD
+
+Display:
+
+- Total verification requests.
+- TRUE count.
+- MISLEADING count.
+- FALSE count.
+- INSUFFICIENT_EVIDENCE count.
+- Recent activity.
+- Verdict distribution.
+- Analysis history.
+
+Use Chart.js.
+
+All statistics must come from actual database records.
+
+TASK 5.3: VERIFICATION INTERFACE
+
+Users must be able to:
+
+1. Upload an image.
+2. Enter a caption.
+3. Start verification.
+4. View image preview.
+5. View EXIF information.
+6. View OCR output.
+7. View image analysis.
+8. View extracted claims.
+9. View external evidence.
+10. View verdict.
+11. View confidence score.
+12. View explanation.
+13. Download PDF report.
+
+TASK 5.4: BACKEND REST APIs
+
+Implement:
+
+POST /api/upload
+
+POST /api/verify
+
+POST /api/analyze-image
+
+POST /api/analyze-caption
+
+GET /api/results/{id}
+
+GET /api/history
+
+GET /api/dashboard
+
+GET /api/health
+
+Implement proper validation, error handling, logging, and response schemas.
+
+Enable FastAPI Swagger documentation.
+
+TASK 5.5: DATABASE
+
+Use PostgreSQL and SQLAlchemy.
+
+Create tables for:
+
+1. Verification records.
+2. Image metadata.
+3. Extracted claims.
+4. Evidence sources.
+5. Verification verdicts.
+6. Analysis history.
+
+Implement relationships and database migrations.
+
+Persist analysis results.
+
+TASK 5.6: SECURITY
+
+Implement:
+
+- Upload validation.
+- File size restrictions.
+- Input validation.
+- API key protection.
+- CORS configuration.
+- Rate limiting.
+- Secure image storage.
+- Temporary file cleanup.
+- Safe error handling.
+- Environment variable protection.
+
+Treat uploaded content and retrieved webpages as untrusted inputs.
+
+TASK 5.7: PDF REPORT
+
+Generate downloadable reports containing:
+
+- Uploaded image.
+- Caption.
+- EXIF information.
+- OCR results.
+- Image analysis.
+- Extracted claims.
+- Supporting evidence.
+- Contradicting evidence.
+- Final verdict.
+- Confidence score.
+- Explanation.
+- Source URLs.
+- Analysis date.
+
+TASK 5.8: TESTING
+
+Use pytest.
+
+Perform:
+
+- Unit testing.
+- Integration testing.
+- API testing.
+- Database testing.
+- Frontend testing.
+- End-to-end testing.
+
+Test these scenarios:
+
+1. Genuine image with accurate caption.
+2. Genuine image with misleading caption.
+3. Image with false caption.
+4. Image with insufficient evidence.
+5. Image without EXIF metadata.
+6. Unsupported file format.
+7. Corrupted image.
+8. Empty caption.
+9. External API unavailable.
+10. Conflicting external evidence.
+
+TASK 5.9: CLOUD DEPLOYMENT
+
+Deploy using Google Cloud Platform.
+
+Frontend:
+Firebase Hosting.
+
+Backend:
+Google Cloud Run.
+
+Database:
+Cloud SQL PostgreSQL.
+
+Storage:
+Google Cloud Storage.
+
+AI:
+Gemini API or Vertex AI.
+
+Complete:
+
+1. Google Cloud project configuration.
+2. Required API activation.
+3. IAM permissions.
+4. Production environment variables.
+5. Database configuration.
+6. Storage configuration.
+7. Docker image creation.
+8. Cloud Run deployment.
+9. Firebase deployment.
+10. Frontend/backend integration.
+11. CORS configuration.
+12. Error resolution.
+13. Live API testing.
+14. Image upload testing.
+15. Complete verification workflow testing.
+16. Database persistence testing.
+17. PDF download testing.
+18. Public URL verification.
+
+DELIVERABLES:
+
+- Complete frontend.
+- Complete backend.
+- Working database.
+- AI integration.
+- Dashboard.
+- PDF reports.
+- Tests.
+- Deployment.
+- Public application URL.
+
+==================================================
+9. PROJECT FOLDER STRUCTURE
+==================================================
+
+Create a modular project structure:
+
+fact-check-multimodal-ai/
+
+frontend/
+    index.html
+    dashboard.html
+    upload.html
+    results.html
+    history.html
+    about.html
+    css/
+        style.css
+    js/
+        app.js
+        upload.js
+        dashboard.js
+        results.js
+    assets/
+
+backend/
+    main.py
+    config.py
+    database.py
+    models/
+    schemas/
+    routes/
+    services/
+        image_analysis.py
+        exif_analysis.py
+        ocr_service.py
+        vision_service.py
+        caption_analysis.py
+        claim_extraction.py
+        evidence_retrieval.py
+        verdict_engine.py
+        report_generator.py
+    utils/
+    tests/
+
+uploads/
+reports/
+documentation/
+
+requirements.txt
+.env.example
+.gitignore
+Dockerfile
+docker-compose.yml
+README.md
+
+You can improve the structure when necessary.
+
+All files must contain actual implementation code where required.
+
+==================================================
+10. COMPLETE APPLICATION WORKFLOW
+==================================================
+
+Implement the following complete process:
+
+STEP 1: User opens the application.
+
+STEP 2: User uploads an image.
+
+STEP 3: User enters its associated caption.
+
+STEP 4: Backend validates the input.
+
+STEP 5: EXIF metadata is extracted.
+
+STEP 6: Image forensic analysis is performed.
+
+STEP 7: Computer vision analyzes the image.
+
+STEP 8: OCR extracts text.
+
+STEP 9: NLP analyzes the caption.
+
+STEP 10: AI extracts factual claims.
+
+STEP 11: External APIs retrieve relevant evidence.
+
+STEP 12: Source credibility is evaluated.
+
+STEP 13: Visual and textual evidence are compared.
+
+STEP 14: Metadata and contextual information are evaluated.
+
+STEP 15: Evidence is aggregated.
+
+STEP 16: Verdict engine generates a result.
+
+STEP 17: Confidence score is calculated.
+
+STEP 18: Explainable report is generated.
+
+STEP 19: Results are saved in PostgreSQL.
+
+STEP 20: User views the verification result.
+
+STEP 21: User downloads the PDF report.
+
+==================================================
+11. UI AND DESIGN REQUIREMENTS
+==================================================
+
+Build a professional AI-powered dashboard.
+
+Design requirements:
+
+- Modern technology theme.
+- Dark blue and white color palette.
+- Responsive layout.
+- Professional typography.
+- Sidebar navigation.
+- Attractive dashboard cards.
+- Image upload component.
+- Analysis progress indicator.
+- Evidence cards.
+- Interactive charts.
+- Clean result page.
+- Mobile-friendly interface.
+
+Verdict colors:
+
+TRUE: Green.
+
+MISLEADING: Orange.
+
+FALSE: Red.
+
+INSUFFICIENT_EVIDENCE: Grey.
+
+Make the interface simple, attractive, and easy to understand.
+
+Every button, form, link, and feature must work.
+
+==================================================
+12. AI PROMPT ENGINEERING
+==================================================
+
+Create separate structured prompts for:
+
+1. Image analysis.
+2. Caption analysis.
+3. Factual claim extraction.
+4. Evidence comparison.
+5. Verdict generation.
+6. Explanation generation.
+
+The AI must:
+
+- Avoid hallucinations.
+- Separate observations from assumptions.
+- Distinguish facts from opinions.
+- Identify contradictions.
+- Explain uncertainty.
+- Never invent source URLs.
+- Never fabricate evidence.
+- Return structured JSON.
+- Follow a validated response schema.
+
+Example response:
+
+{
+  "verdict": "MISLEADING",
+  "confidence_score": 82,
+  "summary": "The image may be genuine, but the supplied caption does not match its verified context.",
+  "image_analysis": [],
+  "metadata_analysis": {},
+  "ocr_text": "",
+  "extracted_claims": [],
+  "supporting_evidence": [],
+  "contradicting_evidence": [],
+  "limitations": [],
+  "sources": []
+}
+
+Validate every response using Pydantic.
+
+==================================================
+13. API AND ENVIRONMENT CONFIGURATION
+==================================================
+
+Create .env.example:
+
+GEMINI_API_KEY=
+GOOGLE_CLOUD_PROJECT=
+GOOGLE_APPLICATION_CREDENTIALS=
+DATABASE_URL=
+GOOGLE_FACT_CHECK_API_KEY=
+SEARCH_API_KEY=
+SEARCH_ENGINE_ID=
+SECRET_KEY=
+FRONTEND_URL=
+
+Use only the credentials required by the selected integrations.
+
+Explain how to obtain and configure each API key.
+
+Never hardcode API credentials.
+
+Never commit .env to GitHub.
+
+If an API is unavailable, display a clear error and use a documented fallback where possible.
+
+Do not pretend that an unconfigured integration is working.
+
+==================================================
+14. DOCUMENTATION REQUIREMENTS
+==================================================
+
+Generate:
+
+1. README.md.
+2. System architecture diagram.
+3. Database ER diagram.
+4. Workflow diagram.
+5. API documentation.
+6. Installation guide.
+7. Environment setup guide.
+8. Database setup guide.
+9. Local execution guide.
+10. Testing guide.
+11. Deployment guide.
+12. Known limitations.
+13. Future enhancements.
+
+Explain everything in beginner-friendly language.
+
+==================================================
+15. STRICT IMPLEMENTATION RULES
+==================================================
+
+Follow these instructions:
+
+1. Analyze the entire project specification.
+2. Create the complete architecture.
+3. Create all project folders.
+4. Implement Module 1.
+5. Test Module 1.
+6. Implement Module 2.
+7. Test Module 2.
+8. Implement Module 3.
+9. Test Module 3.
+10. Implement Module 4.
+11. Test Module 4.
+12. Implement Module 5.
+13. Integrate all components.
+14. Test the entire application.
+15. Fix all errors.
+16. Generate documentation.
+17. Prepare production configuration.
+18. Deploy the application.
+19. Verify the live application.
+
+Additional requirements:
+
+- Do not stop after generating a roadmap.
+- Do not create incomplete code.
+- Do not create fake API responses.
+- Do not leave empty placeholder functions.
+- Do not create non-functional buttons.
+- Do not skip database integration.
+- Do not skip external API integration.
+- Do not skip testing.
+- Do not claim successful deployment without verification.
+- Do not expose API credentials.
+- Do not store uploaded files indefinitely without a defined retention policy.
+
+When cloud permissions, account login, billing activation, or API credentials require my participation, explain exactly what I need to do and pause only at that specific step.
+
+Continue all other implementation tasks that do not require my participation.
+
+==================================================
+16. FINAL ACCEPTANCE CHECKLIST
+==================================================
+
+[ ] Complete architecture.
+
+[ ] Python environment configured.
+
+[ ] FastAPI backend working.
+
+[ ] Frontend working.
+
+[ ] PostgreSQL connected.
+
+[ ] Image upload working.
+
+[ ] EXIF extraction working.
+
+[ ] Image forensic analysis working.
+
+[ ] Computer vision working.
+
+[ ] OCR working.
+
+[ ] Caption analysis working.
+
+[ ] NLP claim extraction working.
+
+[ ] Named Entity Recognition working.
+
+[ ] Evidence retrieval working when configured.
+
+[ ] Source credibility assessment implemented.
+
+[ ] Multimodal comparison working.
+
+[ ] Verdict generation working.
+
+[ ] Confidence scoring implemented.
+
+[ ] Explainable AI report working.
+
+[ ] Dashboard statistics working.
+
+[ ] Analysis history working.
+
+[ ] PDF report downloads working.
+
+[ ] REST APIs working.
+
+[ ] Error handling implemented.
+
+[ ] Security measures implemented.
+
+[ ] Automated tests passing.
+
+[ ] Documentation completed.
+
+[ ] Docker configuration completed.
+
+[ ] GCP deployment completed.
+
+[ ] Public frontend URL accessible.
+
+[ ] Public backend URL accessible.
+
+[ ] Complete production workflow tested.
+
+==================================================
+17. FINAL PROJECT DELIVERABLES
+==================================================
+
+At the end, provide:
+
+1. Complete source code.
+2. Final project folder structure.
+3. All five completed modules.
+4. Complete frontend.
+5. Complete backend.
+6. Database schema.
+7. AI integration details.
+8. API documentation.
+9. Installation instructions.
+10. Local execution instructions.
+11. Test results.
+12. Deployment configuration.
+13. Live frontend URL.
+14. Live backend API URL.
+15. Known limitations.
+16. Future enhancement recommendations.
+
+Clearly identify any features that require additional credentials or paid services.
+
+==================================================
+18. FINAL COMMAND TO ANTIGRAVITY
+==================================================
+
+BEGIN IMPLEMENTATION IMMEDIATELY.
+
+Build the entire project from scratch.
+
+Do not just explain how to build it. Create the actual files, write complete source code, integrate frontend and backend, connect the database, configure AI services, run the application, test every module, fix errors, and deploy it.
+
+Work systematically through all five modules and their subtasks.
+
+Do not stop at a basic demo.
+
+Do not skip any requirements.
+
+The final result must be a complete, fully functional, professional, secure, explainable AI-powered multimodal misinformation detection and fact-verification system that runs locally and is successfully deployed online.
+
+Prioritize factual accuracy, evidence transparency, reliability, security, maintainability, and beginner-friendly implementation.
+
+START BUILDING NOW.

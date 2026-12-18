@@ -1,0 +1,6 @@
+{
+  "name": "VeritasLens — Multimodal Fact Verification",
+  "description": "AI-powered multimodal misinformation detection and fact verification platform combining computer vision, EXIF forensics, OCR, NLP claim extraction, web evidence grounding, and Cloud SQL persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
